@@ -1,0 +1,424 @@
+{
+  "lesson_id": "l21",
+  "lesson_number": 21,
+  "title_en": "Greeting My Family",
+  "title_py": "Wènhòu wǒ de jiārén",
+  "graded_at": "2026-11-28",
+  "score": 237,
+  "max": 375,
+  "written_score": 213,
+  "written_max": 330,
+  "voice_score": 24,
+  "voice_max": 45,
+  "items": [
+    {
+      "n": "1",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "hello",
+      "prompt_py": "?",
+      "answer": "nǐ hǎo",
+      "expected": [
+        "nǐ hǎo"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "2",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "thank you",
+      "prompt_py": "?",
+      "answer": "xiéxie",
+      "expected": [
+        "xièxie"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "xièxie",
+      "note": "tone: xiéxie should be xièxie (4th on xiè, not 2nd)"
+    },
+    {
+      "n": "3",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "goodbye",
+      "prompt_py": "?",
+      "answer": "zaìjiàn",
+      "expected": [
+        "zàijiàn"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "zàijiàn",
+      "note": "tone mark placement: zaìjiàn should be zàijiàn (4th on à, not ì)"
+    },
+    {
+      "n": "4",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "apple",
+      "prompt_py": "?",
+      "answer": "pínggoǔ ",
+      "expected": [
+        "píngguǒ"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "píngguǒ",
+      "note": "pínggoǔ should be píngguǒ (guǒ, not goǔ) — likely uo/ou typo (override candidate)"
+    },
+    {
+      "n": "5",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "dad",
+      "prompt_py": "?",
+      "answer": "bába",
+      "expected": [
+        "bàba"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "bàba",
+      "note": "tone: bába should be bàba (4th on bà, not 2nd)"
+    },
+    {
+      "n": "6",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "four",
+      "prompt_py": "?",
+      "answer": "sì ",
+      "expected": [
+        "sì"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "7",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "vegetable / dish",
+      "prompt_py": "?",
+      "answer": "cǎi ",
+      "expected": [
+        "cài"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "cài",
+      "note": "tone: cǎi should be cài (4th, not 3rd)"
+    },
+    {
+      "n": "8",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "animal",
+      "prompt_py": "?",
+      "answer": "dóngwu ",
+      "expected": [
+        "dòngwù"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "dòngwù",
+      "note": "tone: dóngwu should be dòngwù (4th on both)"
+    },
+    {
+      "n": "9",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "mèimei",
+      "prompt_py": "?",
+      "answer": "younger sister",
+      "expected": [
+        "younger sister",
+        "little sister",
+        "sister"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "10",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "nǎinai",
+      "prompt_py": "?",
+      "answer": "grandma",
+      "expected": [
+        "grandma",
+        "grandmother",
+        "paternal grandmother"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "11",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "báisè",
+      "prompt_py": "?",
+      "answer": "white",
+      "expected": [
+        "white"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "12",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "hěn",
+      "prompt_py": "?",
+      "answer": "very",
+      "expected": [
+        "very"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "13",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "māma",
+      "prompt_py": "?",
+      "answer": "mom",
+      "expected": [
+        "mom",
+        "mother",
+        "mama",
+        "mum"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "14",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "jiějie",
+      "prompt_py": "?",
+      "answer": "older sister",
+      "expected": [
+        "older sister",
+        "big sister",
+        "sister"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "15",
+      "section": "C · Fill in the blank",
+      "kind": "pinyin",
+      "prompt_en": "Hello, dad!",
+      "prompt_py": "Nǐ ___, bàba!",
+      "answer": "hǎo",
+      "expected": [
+        "hǎo"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "16",
+      "section": "C · Fill in the blank",
+      "kind": "pinyin",
+      "prompt_en": "I eat vegetables.",
+      "prompt_py": "Wǒ chī ___.",
+      "answer": "cǎi",
+      "expected": [
+        "cài"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "cài",
+      "note": "tone: cǎi should be cài (4th, not 3rd)"
+    },
+    {
+      "n": "17",
+      "section": "C · Fill in the blank",
+      "kind": "pinyin",
+      "prompt_en": "I am very good.",
+      "prompt_py": "Wǒ ___ hǎo.",
+      "answer": "hén",
+      "expected": [
+        "hěn"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "hěn",
+      "note": "tone: hén should be hěn (3rd, not 2nd)"
+    },
+    {
+      "n": "18",
+      "section": "C · Fill in the blank",
+      "kind": "pinyin",
+      "prompt_en": "A cat is an animal.",
+      "prompt_py": "Māo shì ___.",
+      "answer": "dóngwu",
+      "expected": [
+        "dòngwù"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "dòngwù",
+      "note": "tone: dóngwu should be dòngwù (4th on both)"
+    },
+    {
+      "n": "19",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "My younger sister eats an apple.",
+      "prompt_py": null,
+      "answer": "wǒde mèimei chī píngguǒ",
+      "expected": [
+        "Wǒ de mèimei chī píngguǒ."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "20",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "Goodbye, grandma!",
+      "prompt_py": null,
+      "answer": "zàijiàn nǎinai",
+      "expected": [
+        "Zàijiàn, nǎinai!"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "Zàijiàn, nǎinai!",
+      "note": "pinyin is right (zàijiàn nǎinai); site marked wrong for missing comma/! — punctuation-only (override candidate)"
+    },
+    {
+      "n": "21",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "I have four apples.",
+      "prompt_py": null,
+      "answer": "wǒ yǒu si gè píngguǒ",
+      "expected": [
+        "Wǒ yǒu sì gè píngguǒ."
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ yǒu sì gè píngguǒ.",
+      "note": "missing tone: si should be sì"
+    },
+    {
+      "n": "22",
+      "section": "E · About you",
+      "kind": "sentence",
+      "prompt_en": "Say hello to someone in your family in a full pinyin sentence.",
+      "prompt_py": null,
+      "answer": "Nǐhǎo māma ",
+      "expected": [
+        "Nǐ hǎo, māma!"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "S1",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Hello, dad! Hello, mom!",
+      "prompt_py": "Nǐ hǎo, bàba! Nǐ hǎo, māma!",
+      "answer": null,
+      "expected": [
+        "Nǐ hǎo, bàba! Nǐ hǎo, māma!"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Nǐ hǎo, bàba! Nǐ hǎo, māma!",
+      "note": "Nǐ hǎo, bàba! Nǐ hǎo, māma! — phrase comes through clearly (dad then mom). Tones aren't clean enough for full credit, but this clip isn't clear enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S2",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "How are you? I am very good, thank you!",
+      "prompt_py": "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie!",
+      "answer": null,
+      "expected": [
+        "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie!"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie!",
+      "note": "Nǐ hǎo ma? Wǒ hěn hǎo, xièxie! — phrase comes through clearly (including hěn hǎo and xièxie). Tones aren't clean enough for full credit, but this clip isn't clear enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S3",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Goodbye, grandma!",
+      "prompt_py": "Zàijiàn, nǎinai!",
+      "answer": null,
+      "expected": [
+        "Zàijiàn, nǎinai!"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Zàijiàn, nǎinai!",
+      "note": "Zàijiàn is clear; nǎinai is weak on this clip (unprompted ASR often stopped at 再见), so not full credit. Tones aren't clearly assessable here."
+    }
+  ]
+}
