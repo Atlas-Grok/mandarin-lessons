@@ -1,0 +1,420 @@
+{
+  "lesson_id": "l22",
+  "lesson_number": 22,
+  "title_en": "Five People at Home",
+  "title_py": "Wǒ jiā yǒu wǔ gè rén",
+  "graded_at": "2026-11-28",
+  "score": 278,
+  "max": 375,
+  "written_score": 254,
+  "written_max": 330,
+  "voice_score": 24,
+  "voice_max": 45,
+  "items": [
+    {
+      "n": "1",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "five",
+      "prompt_py": "?",
+      "answer": "wǔ",
+      "expected": [
+        "wǔ"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "2",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "fish",
+      "prompt_py": "?",
+      "answer": "yù ",
+      "expected": [
+        "yú"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "yú",
+      "note": "tone: yù should be yú (2nd, not 4th)"
+    },
+    {
+      "n": "3",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "soup",
+      "prompt_py": "?",
+      "answer": "tāng",
+      "expected": [
+        "tāng"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "4",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "vegetable / dish",
+      "prompt_py": "?",
+      "answer": "cài ",
+      "expected": [
+        "cài"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "5",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "white",
+      "prompt_py": "?",
+      "answer": "báisè",
+      "expected": [
+        "báisè"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "6",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "four",
+      "prompt_py": "?",
+      "answer": "sí",
+      "expected": [
+        "sì"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "sì",
+      "note": "tone: sí should be sì (4th, not 2nd)"
+    },
+    {
+      "n": "7",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "animal",
+      "prompt_py": "?",
+      "answer": "dóngwú",
+      "expected": [
+        "dòngwù"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "dòngwù",
+      "note": "tone: dóngwú should be dòngwù (4th on both, not 2nd)"
+    },
+    {
+      "n": "8",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "and",
+      "prompt_py": "?",
+      "answer": "hē",
+      "expected": [
+        "hé"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "hé",
+      "note": "hē (to drink, 1st) should be hé (and, 2nd)"
+    },
+    {
+      "n": "9",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "rén",
+      "prompt_py": "?",
+      "answer": "person",
+      "expected": [
+        "person",
+        "people"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "10",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "tāng",
+      "prompt_py": "?",
+      "answer": "soup ",
+      "expected": [
+        "soup"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "11",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "yī",
+      "prompt_py": "?",
+      "answer": "one",
+      "expected": [
+        "one"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "12",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "mèimei",
+      "prompt_py": "?",
+      "answer": "younger sister",
+      "expected": [
+        "younger sister",
+        "little sister",
+        "sister"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "13",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "jiā",
+      "prompt_py": "?",
+      "answer": "home",
+      "expected": [
+        "home",
+        "family"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "14",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "nǎinai",
+      "prompt_py": "?",
+      "answer": "grandma",
+      "expected": [
+        "grandma",
+        "grandmother"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "15",
+      "section": "C · Fill in the blank (the story)",
+      "kind": "pinyin",
+      "prompt_en": "We have five people at home.",
+      "prompt_py": "Wǒ jiā yǒu ___ gè rén.",
+      "answer": "wǔ",
+      "expected": [
+        "wǔ"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "16",
+      "section": "C · Fill in the blank (the story)",
+      "kind": "pinyin",
+      "prompt_en": "Older sister eats fish.",
+      "prompt_py": "Jiějie chī ___.",
+      "answer": "yù ",
+      "expected": [
+        "yú"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "yú",
+      "note": "tone: yù should be yú (2nd, not 4th)"
+    },
+    {
+      "n": "17",
+      "section": "C · Fill in the blank (the story)",
+      "kind": "pinyin",
+      "prompt_en": "Younger sister drinks soup.",
+      "prompt_py": "Mèimei hē ___.",
+      "answer": "tāng",
+      "expected": [
+        "tāng"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "18",
+      "section": "C · Fill in the blank (the story)",
+      "kind": "pinyin",
+      "prompt_en": "Dad and mom.",
+      "prompt_py": "Bàba ___ māma.",
+      "answer": "hē",
+      "expected": [
+        "hé"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "hé",
+      "note": "hē (to drink, 1st) should be hé (and, 2nd) in Bàba ___ māma"
+    },
+    {
+      "n": "19",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "Mom eats vegetables.",
+      "prompt_py": null,
+      "answer": "māma chī cài",
+      "expected": [
+        "Māma chī cài."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "20",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "I eat four apples.",
+      "prompt_py": null,
+      "answer": "wǒ chī sìgè píngguǒ",
+      "expected": [
+        "Wǒ chī sì gè píngguǒ."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "21",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "The cat is an animal.",
+      "prompt_py": null,
+      "answer": "māo shi dòngwù ",
+      "expected": [
+        "Māo shì dòngwù."
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Māo shì dòngwù.",
+      "note": "missing tone: shi should be shì"
+    },
+    {
+      "n": "22",
+      "section": "E · About you",
+      "kind": "sentence",
+      "prompt_en": "Write a pinyin sentence about who in your family eats or drinks something.",
+      "prompt_py": null,
+      "answer": "wǒde érzì chī yù ",
+      "expected": [
+        "Māma chī cài."
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "Māma chī cài.",
+      "note": "site regex marked this wrong, but “wǒde érzì chī yù” is a real sentence (my son eats fish); tones: érzì should be érzi, yù should be yú (override candidate — at least partial)"
+    },
+    {
+      "n": "S1",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "We have five people at home.",
+      "prompt_py": "Wǒ jiā yǒu wǔ gè rén.",
+      "answer": null,
+      "expected": [
+        "Wǒ jiā yǒu wǔ gè rén."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ jiā yǒu wǔ gè rén.",
+      "note": "Wǒ jiā yǒu wǔ gè rén. — the sentence comes through (jiā, yǒu, and rén are clear; wǔ is favored over sì but weaker). Tones aren't clean enough for full credit, but this clip isn't clear enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S2",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Older sister eats fish, younger sister drinks soup.",
+      "prompt_py": "Jiějie chī yú, mèimei hē tāng.",
+      "answer": null,
+      "expected": [
+        "Jiějie chī yú, mèimei hē tāng."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Jiějie chī yú, mèimei hē tāng.",
+      "note": "Jiějie chī yú, mèimei hē tāng. — the sentence comes through (mèimei hē tāng is clear; jiějie and chī are favored). Tones aren't clean enough for full credit, and I can't name one syllable from this clip."
+    },
+    {
+      "n": "S3",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "I have a cat. The cat is white.",
+      "prompt_py": "Wǒ yǒu yì zhī māo. Māo shì báisè.",
+      "answer": null,
+      "expected": [
+        "Wǒ yǒu yì zhī māo. Māo shì báisè."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ yǒu yì zhī māo. Māo shì báisè.",
+      "note": "Wǒ yǒu yì zhī māo. Māo shì báisè. — forced alignment favors the target (māo over gǒu, bái over hēi), but unprompted ASR did not lock onto the sentence, so not full credit. Tones aren't clearly assessable on this clip."
+    }
+  ]
+}
