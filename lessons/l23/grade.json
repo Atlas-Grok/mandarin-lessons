@@ -1,0 +1,432 @@
+{
+  "lesson_id": "l23",
+  "lesson_number": 23,
+  "title_en": "Mistake Clinic: Fix the Tones",
+  "title_py": "Cuòwù mén zhěn: gǎizhèng shēngdiào",
+  "graded_at": "2026-11-29",
+  "score": 341,
+  "max": 390,
+  "written_score": 317,
+  "written_max": 345,
+  "voice_score": 24,
+  "voice_max": 45,
+  "items": [
+    {
+      "n": "1",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "milk",
+      "prompt_py": "?",
+      "answer": "niúnǎi",
+      "expected": [
+        "niúnǎi"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "2",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "tea",
+      "prompt_py": "?",
+      "answer": "chá ",
+      "expected": [
+        "chá"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "3",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "meat",
+      "prompt_py": "?",
+      "answer": "ròu",
+      "expected": [
+        "ròu"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "4",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "bread",
+      "prompt_py": "?",
+      "answer": "miànbāo",
+      "expected": [
+        "miànbāo"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "5",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "hello",
+      "prompt_py": "?",
+      "answer": "nǐhǎo",
+      "expected": [
+        "nǐ hǎo"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "6",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "thank you",
+      "prompt_py": "?",
+      "answer": "xiéxie",
+      "expected": [
+        "xièxie"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "xièxie",
+      "note": "tone: xiéxie should be xièxie (4th on xiè, not 2nd)"
+    },
+    {
+      "n": "7",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "very",
+      "prompt_py": "?",
+      "answer": "hěn",
+      "expected": [
+        "hěn"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "8",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "four",
+      "prompt_py": "?",
+      "answer": "sì",
+      "expected": [
+        "sì"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "9",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "how many",
+      "prompt_py": "?",
+      "answer": "jǐ",
+      "expected": [
+        "jǐ"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "10",
+      "section": "A · Fix the tone (English → pinyin)",
+      "kind": "pinyin",
+      "prompt_en": "older sister",
+      "prompt_py": "?",
+      "answer": "jiéjie",
+      "expected": [
+        "jiějie"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "jiějie",
+      "note": "tone: jiéjie should be jiějie (3rd on jiě, not 2nd)"
+    },
+    {
+      "n": "11",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "chá",
+      "prompt_py": "?",
+      "answer": "tea",
+      "expected": [
+        "tea"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "12",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "ròu",
+      "prompt_py": "?",
+      "answer": "meat",
+      "expected": [
+        "meat"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "13",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "sì",
+      "prompt_py": "?",
+      "answer": "four",
+      "expected": [
+        "four"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "14",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "jǐ",
+      "prompt_py": "?",
+      "answer": "how many",
+      "expected": [
+        "how many",
+        "how much"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "15",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "yú",
+      "prompt_py": "?",
+      "answer": "fish",
+      "expected": [
+        "fish"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "16",
+      "section": "C · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "I don't drink milk.",
+      "prompt_py": "Wǒ ___ hē niúnǎi.",
+      "answer": "bù ",
+      "expected": [
+        "bù"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "17",
+      "section": "C · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "I don't eat meat.",
+      "prompt_py": "Wǒ ___ chī ròu.",
+      "answer": "bù",
+      "expected": [
+        "bù"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "18",
+      "section": "C · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "My older sister drinks tea.",
+      "prompt_py": "Wǒ de ___ hē chá.",
+      "answer": "jièjie",
+      "expected": [
+        "jiějie"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "jiějie",
+      "note": "tone: jièjie should be jiějie (3rd on jiě, not 4th)"
+    },
+    {
+      "n": "19",
+      "section": "C · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "Do you eat bread?",
+      "prompt_py": "Nǐ chī ___ ma?",
+      "answer": "miànbāo",
+      "expected": [
+        "miànbāo"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "20",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "I don't eat meat.",
+      "prompt_py": null,
+      "answer": "wǒ bù chi ròu",
+      "expected": [
+        "Wǒ bù chī ròu."
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ bù chī ròu.",
+      "note": "missing tone: chi should be chī"
+    },
+    {
+      "n": "21",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "Do you drink tea?",
+      "prompt_py": null,
+      "answer": "nǐ hē chá ma",
+      "expected": [
+        "Nǐ hē chá ma?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "22",
+      "section": "D · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "I eat four apples.",
+      "prompt_py": null,
+      "answer": "wǒ chī sìgè píngguǒ",
+      "expected": [
+        "Wǒ chī sì gè píngguǒ."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "23",
+      "section": "E · About you",
+      "kind": "sentence",
+      "prompt_en": "Write a pinyin sentence about something you do not drink or eat. Mark every tone.",
+      "prompt_py": null,
+      "answer": "wǒbù chīyù",
+      "expected": [
+        "Wǒ bù chī ròu."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "S1",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "I don't drink milk.",
+      "prompt_py": "Wǒ bù hē niúnǎi.",
+      "answer": null,
+      "expected": [
+        "Wǒ bù hē niúnǎi."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ bù hē niúnǎi.",
+      "note": "Wǒ bù hē niúnǎi. — the sentence comes through (one unprompted pass is 我不喝牛奶; forced alignment strongly prefers the target, and hē and niúnǎi are especially clear). bù is a bit weaker — other passes heard 都 — but decoys are worse. Tones aren't clean enough for full credit, and this clip isn't clear enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S2",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Do you drink tea?",
+      "prompt_py": "Nǐ hē chá ma?",
+      "answer": null,
+      "expected": [
+        "Nǐ hē chá ma?"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Nǐ hē chá ma?",
+      "note": "Nǐ hē chá ma? — the question comes through (chá is the strongest token; nǐ and ma are favored; medium unprompted heard 你沒喝茶嗎). 喝 is weaker in forced alignment, but decoys are worse. Tones aren't clean enough for full credit, and I can't name one syllable from this clip."
+    },
+    {
+      "n": "S3",
+      "section": "F · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Thank you, goodbye!",
+      "prompt_py": "Xièxie, zàijiàn!",
+      "answer": null,
+      "expected": [
+        "Xièxie, zàijiàn!"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Xièxie, zàijiàn!",
+      "note": "Xièxie, zàijiàn! — the phrase comes through clearly (unprompted 謝謝,再見 on every Mandarin pass; 谢谢 is stronger than 再见). Tones aren't clean enough for full credit, and this clip isn't clear enough to name one syllable that cost the points."
+    }
+  ]
+}
