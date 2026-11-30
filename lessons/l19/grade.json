@@ -4,9 +4,9 @@
   "title_en": "Who Eats What?",
   "title_py": "Shéi chī shénme?",
   "graded_at": "2026-11-23",
-  "score": 177,
+  "score": 224,
   "max": 300,
-  "written_score": 153,
+  "written_score": 200,
   "written_max": 255,
   "voice_score": 24,
   "voice_max": 45,
@@ -69,11 +69,11 @@
       "expected": [
         "nǚ'ér"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "correct",
+      "points": 15,
       "max_points": 15,
-      "correction": "nǚ'ér",
-      "note": "nǚ｀ér uses a backtick instead of the apostrophe in nǚ'ér — typographic; otherwise the pinyin and tones are right (override candidate)"
+      "correction": null,
+      "note": "Mei override: typographic slip (backtick for apostrophe in nǚ'ér). Counted as full credit."
     },
     {
       "n": "5",
@@ -277,11 +277,11 @@
       "expected": [
         "Wǒ bù chī ròu."
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "Wǒ bù chī ròu.",
-      "note": "wǒbóchīróu — bó should be bù (same sentence as #9, which was correct); expected Wǒ bù chī ròu. (override candidate if counted as a typo)"
+      "note": "Mei override: typo (bó for bù). Counted as partial; expected Wǒ bù chī ròu."
     },
     {
       "n": "S1",
