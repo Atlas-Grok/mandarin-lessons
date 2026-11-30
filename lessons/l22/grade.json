@@ -4,9 +4,9 @@
   "title_en": "Five People at Home",
   "title_py": "Wǒ jiā yǒu wǔ gè rén",
   "graded_at": "2026-11-28",
-  "score": 278,
+  "score": 298,
   "max": 375,
-  "written_score": 254,
+  "written_score": 274,
   "written_max": 330,
   "voice_score": 24,
   "voice_max": 45,
@@ -362,11 +362,11 @@
       "expected": [
         "Māma chī cài."
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "Māma chī cài.",
-      "note": "site regex marked this wrong, but “wǒde érzì chī yù” is a real sentence (my son eats fish); tones: érzì should be érzi, yù should be yú (override candidate — at least partial)"
+      "note": "Mei override: site regex was overly strict; “wǒde érzì chī yù” is a real sentence with tone slips (érzi, yú). Counted as partial."
     },
     {
       "n": "S1",
