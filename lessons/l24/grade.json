@@ -1,0 +1,437 @@
+{
+  "lesson_id": "l24",
+  "lesson_number": 24,
+  "title_en": "Listening Day: Colors, Family and Food",
+  "title_py": "Tīnglì rì: yánsè, jiārén hé shíwù",
+  "graded_at": "2026-11-30",
+  "score": 220,
+  "max": 390,
+  "written_score": 196,
+  "written_max": 345,
+  "voice_score": 24,
+  "voice_max": 45,
+  "items": [
+    {
+      "n": "1",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "báisè",
+      "expected": [
+        "báisè"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "2",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "Lánsè",
+      "expected": [
+        "lánsè"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "3",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "dòngwù",
+      "expected": [
+        "dòngwù"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "4",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "sān",
+      "expected": [
+        "sān"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "5",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "mēimei",
+      "expected": [
+        "mèimei"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "mèimei",
+      "note": "tone: mēimei should be mèimei (4th on mèi, not 1st)"
+    },
+    {
+      "n": "6",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "péngyou",
+      "expected": [
+        "péngyou"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "7",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "tāng",
+      "expected": [
+        "tāng"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "8",
+      "section": "A · Listen → type the pinyin",
+      "kind": "pinyin",
+      "prompt_en": "Listen, then type the pinyin",
+      "prompt_py": "?",
+      "answer": "cái",
+      "expected": [
+        "cài"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "cài",
+      "note": "tone: cái should be cài (4th, not 2nd)"
+    },
+    {
+      "n": "9",
+      "section": "B · Listen → type the English",
+      "kind": "english",
+      "prompt_en": "Listen, then type the English",
+      "prompt_py": "?",
+      "answer": "nǎinai",
+      "expected": [
+        "grandma",
+        "grandmother",
+        "paternal grandmother"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "grandma",
+      "note": "typed the correct pinyin (nǎinai) instead of English (grandma) — Section B asked for English (override candidate)"
+    },
+    {
+      "n": "10",
+      "section": "B · Listen → type the English",
+      "kind": "english",
+      "prompt_en": "Listen, then type the English",
+      "prompt_py": "?",
+      "answer": "dìdi",
+      "expected": [
+        "younger brother"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "younger brother",
+      "note": "typed the correct pinyin (dìdi) instead of English (younger brother) — Section B asked for English (override candidate)"
+    },
+    {
+      "n": "11",
+      "section": "B · Listen → type the English",
+      "kind": "english",
+      "prompt_en": "Listen, then type the English",
+      "prompt_py": "?",
+      "answer": "yú",
+      "expected": [
+        "fish"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "fish",
+      "note": "typed the correct pinyin (yú) instead of English (fish) — Section B asked for English (override candidate)"
+    },
+    {
+      "n": "12",
+      "section": "B · Listen → type the English",
+      "kind": "english",
+      "prompt_en": "Listen, then type the English",
+      "prompt_py": "?",
+      "answer": "yánsè",
+      "expected": [
+        "color",
+        "colour"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "color",
+      "note": "typed the correct pinyin (yánsè) instead of English (color) — Section B asked for English (override candidate)"
+    },
+    {
+      "n": "13",
+      "section": "B · Listen → type the English",
+      "kind": "english",
+      "prompt_en": "Listen, then type the English",
+      "prompt_py": "?",
+      "answer": "māma",
+      "expected": [
+        "mom",
+        "mother",
+        "mum"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "mom",
+      "note": "typed the correct pinyin (māma) instead of English (mom) — Section B asked for English (override candidate)"
+    },
+    {
+      "n": "14",
+      "section": "C · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "Wǒ bù xǐhuan lánsè.",
+      "prompt_py": "?",
+      "answer": "I do not like blue",
+      "expected": [
+        "I don't like blue.",
+        "i do not like blue."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "15",
+      "section": "C · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "Nǐ xǐhuan shénme yánsè?",
+      "prompt_py": "?",
+      "answer": "What color do you like?",
+      "expected": [
+        "What color do you like?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "16",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "I drink soup.",
+      "prompt_py": "Wǒ hē ___.",
+      "answer": "tāng",
+      "expected": [
+        "tāng"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "17",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "My younger brother and younger sister like animals.",
+      "prompt_py": "Wǒ de dìdi ___ mèimei xǐhuan dòngwù.",
+      "answer": "hé",
+      "expected": [
+        "hé"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "18",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "Do you have three friends?",
+      "prompt_py": "Nǐ yǒu ___ gè péngyou ma?",
+      "answer": "sān",
+      "expected": [
+        "sān"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "19",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "My younger sister likes white.",
+      "prompt_py": "Wǒ de mèimei xǐhuan ___.",
+      "answer": "báisè",
+      "expected": [
+        "báisè"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "20",
+      "section": "E · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "I don't like blue.",
+      "prompt_py": null,
+      "answer": "wǒ bù xǐhuan lánsè",
+      "expected": [
+        "Wǒ bù xǐhuan lánsè."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "21",
+      "section": "E · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "My mom eats fish.",
+      "prompt_py": null,
+      "answer": "wǒ māma chī yú",
+      "expected": [
+        "Wǒ māma chī yú."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "22",
+      "section": "E · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "Do you like animals?",
+      "prompt_py": null,
+      "answer": "nǐ xǐhuan dòngwù ma",
+      "expected": [
+        "Nǐ xǐhuan dòngwù ma?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "23",
+      "section": "F · About you",
+      "kind": "sentence",
+      "prompt_en": "Write a pinyin sentence about a color you like or don't like. Mark every tone.",
+      "prompt_py": null,
+      "answer": "Wǒxǐhuanlánsè",
+      "expected": [
+        "Wǒ xǐhuan báisè."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "S1",
+      "section": "G · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "My younger sister likes white.",
+      "prompt_py": "Wǒ de mèimei xǐhuan báisè.",
+      "answer": null,
+      "expected": [
+        "Wǒ de mèimei xǐhuan báisè."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ de mèimei xǐhuan báisè.",
+      "note": "Wǒ de mèimei xǐhuan báisè. — the sentence comes through clearly (unprompted medium is 我的妹妹喜欢白色; forced alignment strongly prefers the target, and 妹妹 and 白色 are especially clear). Tones aren't clean enough for full credit, and this clip isn't clear enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S2",
+      "section": "G · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "What color do you like?",
+      "prompt_py": "Nǐ xǐhuan shénme yánsè?",
+      "answer": null,
+      "expected": [
+        "Nǐ xǐhuan shénme yánsè?"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Nǐ xǐhuan shénme yánsè?",
+      "note": "Nǐ xǐhuan shénme yánsè? — the question comes through clearly (unprompted medium is 你喜歡什麼顏色; even the English pass is “What color do you like?”; forced alignment prefers the target, and 什么颜色 are especially clear). 喜欢 is a bit weaker in forced alignment. Tones aren't clean enough for full credit, and I can't name one syllable from this clip."
+    },
+    {
+      "n": "S3",
+      "section": "G · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "I don't like blue.",
+      "prompt_py": "Wǒ bù xǐhuan lánsè.",
+      "answer": null,
+      "expected": [
+        "Wǒ bù xǐhuan lánsè."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ bù xǐhuan lánsè.",
+      "note": "Wǒ bù xǐhuan lánsè. — forced alignment prefers the target over 白色 and slightly over 绿色 and the version without 不, but unprompted ASR did not lock onto the sentence, so not full credit. 不 is weaker than the rest of the phrase. Tones aren't clearly assessable on this clip."
+    }
+  ]
+}
