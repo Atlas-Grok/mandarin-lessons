@@ -4,9 +4,9 @@
   "title_en": "Listening Day: Colors, Family and Food",
   "title_py": "Tīnglì rì: yánsè, jiārén hé shíwù",
   "graded_at": "2026-11-30",
-  "score": 220,
+  "score": 320,
   "max": 390,
-  "written_score": 196,
+  "written_score": 296,
   "written_max": 345,
   "voice_score": 24,
   "voice_max": 45,
@@ -151,11 +151,11 @@
         "grandmother",
         "paternal grandmother"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "grandma",
-      "note": "typed the correct pinyin (nǎinai) instead of English (grandma) — Section B asked for English (override candidate)"
+      "note": "Mei override: typed the correct pinyin instead of English. Counted as partial; expected grandma."
     },
     {
       "n": "10",
@@ -167,11 +167,11 @@
       "expected": [
         "younger brother"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "younger brother",
-      "note": "typed the correct pinyin (dìdi) instead of English (younger brother) — Section B asked for English (override candidate)"
+      "note": "Mei override: typed the correct pinyin instead of English. Counted as partial; expected younger brother."
     },
     {
       "n": "11",
@@ -183,11 +183,11 @@
       "expected": [
         "fish"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "fish",
-      "note": "typed the correct pinyin (yú) instead of English (fish) — Section B asked for English (override candidate)"
+      "note": "Mei override: typed the correct pinyin instead of English. Counted as partial; expected fish."
     },
     {
       "n": "12",
@@ -200,11 +200,11 @@
         "color",
         "colour"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "color",
-      "note": "typed the correct pinyin (yánsè) instead of English (color) — Section B asked for English (override candidate)"
+      "note": "Mei override: typed the correct pinyin instead of English. Counted as partial; expected color."
     },
     {
       "n": "13",
@@ -218,11 +218,11 @@
         "mother",
         "mum"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "mom",
-      "note": "typed the correct pinyin (māma) instead of English (mom) — Section B asked for English (override candidate)"
+      "note": "Mei override: typed the correct pinyin instead of English. Counted as partial; expected mom."
     },
     {
       "n": "14",
