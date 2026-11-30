@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "id": "l26",
+      "lesson_number": 26,
+      "title_en": "Mini Conversations: My People and My Table",
+      "title_py": "Xiǎo duìhuà: wǒ de jiārén hé wǒ de fàn zhuō",
+      "date": "2026-11-30",
+      "category": "Mixed review",
+      "hsk": 1
+    },
+    {
       "id": "l25",
       "lesson_number": 25,
       "title_en": "Weekly Quiz & Speed Round: Family, Colors and Food",
