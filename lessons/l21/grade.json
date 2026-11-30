@@ -4,9 +4,9 @@
   "title_en": "Greeting My Family",
   "title_py": "Wènhòu wǒ de jiārén",
   "graded_at": "2026-11-28",
-  "score": 237,
+  "score": 284,
   "max": 375,
-  "written_score": 213,
+  "written_score": 260,
   "written_max": 330,
   "voice_score": 24,
   "voice_max": 45,
@@ -69,11 +69,11 @@
       "expected": [
         "píngguǒ"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "píngguǒ",
-      "note": "pínggoǔ should be píngguǒ (guǒ, not goǔ) — likely uo/ou typo (override candidate)"
+      "note": "Mei override: typing slip (pínggoǔ → píngguǒ). Counted as partial."
     },
     {
       "n": "5",
@@ -334,11 +334,11 @@
       "expected": [
         "Zàijiàn, nǎinai!"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "correct",
+      "points": 15,
       "max_points": 15,
-      "correction": "Zàijiàn, nǎinai!",
-      "note": "pinyin is right (zàijiàn nǎinai); site marked wrong for missing comma/! — punctuation-only (override candidate)"
+      "correction": null,
+      "note": "Mei override: punctuation-only difference (zàijiàn nǎinai). Counted as full credit."
     },
     {
       "n": "21",
