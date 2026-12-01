@@ -4,9 +4,9 @@
   "title_en": "Weekly Quiz & Speed Round: Family, Colors and Food",
   "title_py": "Měi zhōu cèyàn hé kuài sù huídá: jiārén, yánsè hé shíwù",
   "graded_at": "2026-11-30",
-  "score": 374,
+  "score": 394,
   "max": 525,
-  "written_score": 350,
+  "written_score": 370,
   "written_max": 480,
   "voice_score": 24,
   "voice_max": 45,
@@ -133,11 +133,11 @@
       "expected": [
         "jīdàn"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "jīdàn",
-      "note": "wrote dàn; expected jīdàn (incomplete — only the second syllable)"
+      "note": "Mei override: dàn alone does mean egg, but the full word is jīdàn. Counted as partial."
     },
     {
       "n": "9",
