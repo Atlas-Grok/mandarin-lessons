@@ -1,0 +1,597 @@
+{
+  "lesson_id": "l25",
+  "lesson_number": 25,
+  "title_en": "Weekly Quiz & Speed Round: Family, Colors and Food",
+  "title_py": "Měi zhōu cèyàn hé kuài sù huídá: jiārén, yánsè hé shíwù",
+  "graded_at": "2026-11-30",
+  "score": 374,
+  "max": 525,
+  "written_score": 350,
+  "written_max": 480,
+  "voice_score": 24,
+  "voice_max": 45,
+  "items": [
+    {
+      "n": "1",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "animal",
+      "prompt_py": "?",
+      "answer": "dòngwù",
+      "expected": [
+        "dòngwù"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "2",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "fish",
+      "prompt_py": "?",
+      "answer": "yú",
+      "expected": [
+        "yú"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "3",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "soup",
+      "prompt_py": "?",
+      "answer": "tāng",
+      "expected": [
+        "tāng"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "4",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "vegetable / dish",
+      "prompt_py": "?",
+      "answer": "cāi",
+      "expected": [
+        "cài"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "cài",
+      "note": "tone: cāi should be cài (4th, not 1st)"
+    },
+    {
+      "n": "5",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "white",
+      "prompt_py": "?",
+      "answer": "báisè",
+      "expected": [
+        "báisè"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "6",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "younger sister",
+      "prompt_py": "?",
+      "answer": "měimei",
+      "expected": [
+        "mèimei"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "mèimei",
+      "note": "tone: měimei should be mèimei (4th on mèi, not 3rd)"
+    },
+    {
+      "n": "7",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "grandma (father's mother)",
+      "prompt_py": "?",
+      "answer": "nǎinai",
+      "expected": [
+        "nǎinai"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "8",
+      "section": "Quiz A · English → pinyin (this week's words)",
+      "kind": "pinyin",
+      "prompt_en": "egg",
+      "prompt_py": "?",
+      "answer": "dàn",
+      "expected": [
+        "jīdàn"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "jīdàn",
+      "note": "wrote dàn; expected jīdàn (incomplete — only the second syllable)"
+    },
+    {
+      "n": "9",
+      "section": "Quiz B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "mǐfàn",
+      "prompt_py": "?",
+      "answer": "rice",
+      "expected": [
+        "rice",
+        "meal",
+        "rice / meal",
+        "cooked rice"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "10",
+      "section": "Quiz B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "dìdi",
+      "prompt_py": "?",
+      "answer": "little brother",
+      "expected": [
+        "younger brother",
+        "little brother"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "11",
+      "section": "Quiz B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "péngyou",
+      "prompt_py": "?",
+      "answer": "friend",
+      "expected": [
+        "friend",
+        "friends"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "12",
+      "section": "Quiz B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "yánsè",
+      "prompt_py": "?",
+      "answer": "color",
+      "expected": [
+        "color",
+        "colour",
+        "colors"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "13",
+      "section": "Quiz B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "zhī",
+      "prompt_py": "?",
+      "answer": "this",
+      "expected": [
+        "counter for animals",
+        "animal counter",
+        "measure word for animals"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "counter for animals",
+      "note": "wrote this; zhī is the animal counter (possibly confused with zhè)"
+    },
+    {
+      "n": "14",
+      "section": "Quiz B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "hé",
+      "prompt_py": "?",
+      "answer": "and",
+      "expected": [
+        "and",
+        "with"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "15",
+      "section": "Quiz C · Sentences",
+      "kind": "english",
+      "prompt_en": "Nǐ chī yú ma?",
+      "prompt_py": "?",
+      "answer": "Do you eat fish?",
+      "expected": [
+        "do you eat fish",
+        "do you eat fish?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "16",
+      "section": "Quiz C · Sentences",
+      "kind": "english",
+      "prompt_en": "Nǐ xǐhuan shénme yánsè?",
+      "prompt_py": "?",
+      "answer": "What color do you like?",
+      "expected": [
+        "what color do you like",
+        "what colour do you like",
+        "what color do you like?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "17",
+      "section": "Quiz C · Sentences",
+      "kind": "sentence",
+      "prompt_en": "I drink soup.",
+      "prompt_py": null,
+      "answer": "wǒ hē tāng",
+      "expected": [
+        "Wǒ hē tāng."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "18",
+      "section": "Quiz C · Sentences",
+      "kind": "sentence",
+      "prompt_en": "My younger sister likes fish.",
+      "prompt_py": null,
+      "answer": "wǒde mèimei xǐhuan yú ",
+      "expected": [
+        "Wǒ de mèimei xǐhuan yú."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "19",
+      "section": "Quiz C · Sentences",
+      "kind": "pinyin",
+      "prompt_en": "I have a cat and a dog.",
+      "prompt_py": "Wǒ yǒu māo ___ gǒu.",
+      "answer": "hé",
+      "expected": [
+        "hé"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "20",
+      "section": "Quiz C · Sentences",
+      "kind": "sentence",
+      "prompt_en": "Say what color you like, in a full pinyin sentence.",
+      "prompt_py": null,
+      "answer": "Wǒ xǐhuan lánsè",
+      "expected": [
+        "Wǒ xǐhuan lánsè."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "21",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "goodbye",
+      "prompt_py": "?",
+      "answer": "záijián",
+      "expected": [
+        "zàijiàn"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "zàijiàn",
+      "note": "tone: záijián should be zàijiàn (4th on both, marks on ài/iàn)"
+    },
+    {
+      "n": "22",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "dad",
+      "prompt_py": "?",
+      "answer": "bāba",
+      "expected": [
+        "bàba"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "bàba",
+      "note": "tone: bāba should be bàba (4th on bà, not 1st)"
+    },
+    {
+      "n": "23",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "one",
+      "prompt_py": "?",
+      "answer": "yī",
+      "expected": [
+        "yī"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "24",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "four",
+      "prompt_py": "?",
+      "answer": "sān",
+      "expected": [
+        "sì"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "sì",
+      "note": "wrote sān (three); expected sì (four)"
+    },
+    {
+      "n": "25",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "very",
+      "prompt_py": "?",
+      "answer": "hén",
+      "expected": [
+        "hěn"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "hěn",
+      "note": "tone: hén should be hěn (3rd, not 2nd)"
+    },
+    {
+      "n": "26",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "good",
+      "prompt_py": "?",
+      "answer": "hǎo",
+      "expected": [
+        "hǎo"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "27",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "home / family",
+      "prompt_py": "?",
+      "answer": "jiá",
+      "expected": [
+        "jiā"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "jiā",
+      "note": "tone: jiá should be jiā (1st, not 2nd)"
+    },
+    {
+      "n": "28",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "pinyin",
+      "prompt_en": "person",
+      "prompt_py": "?",
+      "answer": "rèn",
+      "expected": [
+        "rén"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "rén",
+      "note": "tone: rèn should be rén (2nd, not 4th)"
+    },
+    {
+      "n": "29",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "english",
+      "prompt_en": "Wǒ yǒu yì zhī gǒu.",
+      "prompt_py": "?",
+      "answer": "I have a dog",
+      "expected": [
+        "i have a dog",
+        "i have one dog",
+        "i have a dog."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "30",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "english",
+      "prompt_en": "Nǐ chī shénme?",
+      "prompt_py": "?",
+      "answer": "What do you eat?",
+      "expected": [
+        "what do you eat",
+        "what are you eating",
+        "what do you eat?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "31",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "english",
+      "prompt_en": "Nǐ xǐhuan chī shénme?",
+      "prompt_py": "?",
+      "answer": "What do you like to eat?",
+      "expected": [
+        "what do you like to eat",
+        "what do you like eating",
+        "what do you like to eat?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "32",
+      "section": "⚡ Speed round · weakest words (quick, don't overthink)",
+      "kind": "english",
+      "prompt_en": "Wǒ chī yí gè píngguǒ.",
+      "prompt_py": "?",
+      "answer": "I eat an apple",
+      "expected": [
+        "i eat an apple",
+        "i eat one apple",
+        "i am eating an apple",
+        "i eat an apple."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "S1",
+      "section": "Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Do you eat fish?",
+      "prompt_py": "Nǐ chī yú ma?",
+      "answer": null,
+      "expected": [
+        "Nǐ chī yú ma?"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Nǐ chī yú ma?",
+      "note": "Nǐ chī yú ma? — the question frame comes through (nǐ, chī, and ma are clear; forced alignment prefers the target over 肉 and 茶). Unprompted ASR consistently heard 油 instead of 鱼, so 鱼 is weaker and not full credit. Tones aren't clean enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S2",
+      "section": "Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "I have a dog.",
+      "prompt_py": "Wǒ yǒu yì zhī gǒu.",
+      "answer": null,
+      "expected": [
+        "Wǒ yǒu yì zhī gǒu."
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ yǒu yì zhī gǒu.",
+      "note": "Wǒ yǒu yì zhī gǒu. — the sentence comes through (unprompted medium is 我有一只狗; forced alignment strongly prefers the target over 猫 and 鸡, and 狗 is especially clear). Tones aren't clean enough for full credit, and this clip isn't clear enough to name one syllable that cost the points."
+    },
+    {
+      "n": "S3",
+      "section": "Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "What color do you like?",
+      "prompt_py": "Nǐ xǐhuan shénme yánsè?",
+      "answer": null,
+      "expected": [
+        "Nǐ xǐhuan shénme yánsè?"
+      ],
+      "status": "voice_graded",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Nǐ xǐhuan shénme yánsè?",
+      "note": "Nǐ xǐhuan shénme yánsè? — forced alignment prefers the target (什么颜色 are especially clear; 喜欢 is weaker), and decoys like 动物 and 白色 are much worse, but unprompted ASR did not lock onto the sentence cleanly, so not full credit. Tones aren't clearly assessable on this clip."
+    }
+  ]
+}
