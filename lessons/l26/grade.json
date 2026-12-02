@@ -1,0 +1,476 @@
+{
+  "lesson_id": "l26",
+  "lesson_number": 26,
+  "title_en": "Mini Conversations: My People and My Table",
+  "title_py": "Xiǎo duìhuà: wǒ de jiārén hé wǒ de fàn zhuō",
+  "graded_at": "2026-12-02",
+  "score": 217,
+  "max": 420,
+  "written_score": 172,
+  "written_max": 375,
+  "voice_score": 45,
+  "voice_max": 45,
+  "items": [
+    {
+      "n": "1",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "goodbye",
+      "prompt_py": "?",
+      "answer": "zàijiàn ",
+      "expected": [
+        "zàijiàn"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "2",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "dad",
+      "prompt_py": "?",
+      "answer": "bába",
+      "expected": [
+        "bàba"
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "bàba",
+      "note": "tone: bába should be bàba (4th on bà, not 2nd)"
+    },
+    {
+      "n": "3",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "older brother",
+      "prompt_py": "?",
+      "answer": "gēge",
+      "expected": [
+        "gēge"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "4",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "don't have",
+      "prompt_py": "?",
+      "answer": "búyǒu",
+      "expected": [
+        "méiyǒu"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "méiyǒu",
+      "note": "wrote búyǒu; expected méiyǒu"
+    },
+    {
+      "n": "5",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "friend",
+      "prompt_py": "?",
+      "answer": "péngyou",
+      "expected": [
+        "péngyou"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "6",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "rice / meal",
+      "prompt_py": "?",
+      "answer": "chīfàn ",
+      "expected": [
+        "mǐfàn"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "mǐfàn",
+      "note": "wrote chīfàn (eat a meal); expected mǐfàn (rice / meal)"
+    },
+    {
+      "n": "7",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "egg",
+      "prompt_py": "?",
+      "answer": "jīdàn",
+      "expected": [
+        "jīdàn"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "8",
+      "section": "A · English → pinyin",
+      "kind": "pinyin",
+      "prompt_en": "water",
+      "prompt_py": "?",
+      "answer": "shuǐ",
+      "expected": [
+        "shuǐ"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "9",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "zhī",
+      "prompt_py": "?",
+      "answer": "Count",
+      "expected": [
+        "counter for animals",
+        "animal counter",
+        "measure word for animals"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "counter for animals",
+      "note": "wrote Count; zhī is the counter / measure word for animals"
+    },
+    {
+      "n": "10",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "hé",
+      "prompt_py": "?",
+      "answer": "drink",
+      "expected": [
+        "and",
+        "with"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "and",
+      "note": "wrote drink (hē); expected and / with (hé)"
+    },
+    {
+      "n": "11",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "nà",
+      "prompt_py": "?",
+      "answer": "there",
+      "expected": [
+        "that"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "that",
+      "note": "wrote there; expected that"
+    },
+    {
+      "n": "12",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "hóngsè",
+      "prompt_py": "?",
+      "answer": "yellow",
+      "expected": [
+        "red"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "red",
+      "note": "wrote yellow; expected red (swapped with #13)"
+    },
+    {
+      "n": "13",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "huángsè",
+      "prompt_py": "?",
+      "answer": "red",
+      "expected": [
+        "yellow"
+      ],
+      "status": "wrong",
+      "points": -12,
+      "max_points": 15,
+      "correction": "yellow",
+      "note": "wrote red; expected yellow (swapped with #12)"
+    },
+    {
+      "n": "14",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "érzi",
+      "prompt_py": "?",
+      "answer": "son",
+      "expected": [
+        "son"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "15",
+      "section": "B · Pinyin → English",
+      "kind": "english",
+      "prompt_en": "nǐ hǎo ma",
+      "prompt_py": "?",
+      "answer": "How are you?",
+      "expected": [
+        "how are you",
+        "how are you?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "16",
+      "section": "C · Read the conversation: pinyin → English",
+      "kind": "english",
+      "prompt_en": "Wǒ méiyǒu gēge.",
+      "prompt_py": "?",
+      "answer": "I do not have an older brother",
+      "expected": [
+        "i don't have an older brother",
+        "i do not have an older brother",
+        "i don't have an older brother."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "17",
+      "section": "C · Read the conversation: pinyin → English",
+      "kind": "english",
+      "prompt_en": "Tā yǒu liǎng zhī gǒu hé yì zhī māo.",
+      "prompt_py": "?",
+      "answer": "He has two dogs and a cat",
+      "expected": [
+        "he has two dogs and one cat",
+        "she has two dogs and one cat",
+        "he has two dogs and a cat",
+        "she has two dogs and a cat",
+        "he has two dogs and one cat."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "18",
+      "section": "C · Read the conversation: pinyin → English",
+      "kind": "english",
+      "prompt_en": "Nǐ bàba chī mǐfàn ma?",
+      "prompt_py": "?",
+      "answer": "Does your Dad eat rice?",
+      "expected": [
+        "does your dad eat rice",
+        "does your dad eat rice?",
+        "does your father eat rice",
+        "does your father eat rice?"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "19",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "I don't have an older brother.",
+      "prompt_py": "Wǒ ___ gēge.",
+      "answer": "méiyǒu",
+      "expected": [
+        "méiyǒu"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "20",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "I eat rice and vegetables.",
+      "prompt_py": "Wǒ chī mǐfàn ___ cài.",
+      "answer": "hé",
+      "expected": [
+        "hé"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "21",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "I have one cat.",
+      "prompt_py": "Wǒ yǒu yì ___ māo.",
+      "answer": "zhī ",
+      "expected": [
+        "zhī"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "22",
+      "section": "D · Fill in the blank (type only the missing word)",
+      "kind": "pinyin",
+      "prompt_en": "My dad drinks water.",
+      "prompt_py": "Wǒ bàba hē ___.",
+      "answer": "shuǐ",
+      "expected": [
+        "shuǐ"
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "23",
+      "section": "E · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "My dad eats eggs.",
+      "prompt_py": null,
+      "answer": "wǒ bàba chī jīdàn ",
+      "expected": [
+        "Wǒ bàba chī jīdàn."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "24",
+      "section": "E · Build a sentence",
+      "kind": "sentence",
+      "prompt_en": "My friend has a younger brother.",
+      "prompt_py": null,
+      "answer": "wǒ péng you yǒu didi",
+      "expected": [
+        "Wǒ péngyou yǒu dìdi."
+      ],
+      "status": "partial",
+      "points": 8,
+      "max_points": 15,
+      "correction": "Wǒ péngyou yǒu dìdi.",
+      "note": "missing tones on dìdi; also péngyou was split as péng you"
+    },
+    {
+      "n": "25",
+      "section": "F · About you",
+      "kind": "sentence",
+      "prompt_en": "Write a pinyin sentence about what you have or don't have (a brother, a dog, a cat...). Mark every tone.",
+      "prompt_py": null,
+      "answer": "wǒyǒu māo。 wǒméiyǒugǒu",
+      "expected": [
+        "Wǒ yǒu yì zhī māo."
+      ],
+      "status": "correct",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": null
+    },
+    {
+      "n": "S1",
+      "section": "G · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "I don't have an older brother. I have a younger brother.",
+      "prompt_py": "Wǒ méiyǒu gēge. Wǒ yǒu yí gè dìdi.",
+      "answer": null,
+      "expected": [
+        "Wǒ méiyǒu gēge. Wǒ yǒu yí gè dìdi."
+      ],
+      "status": "voice_graded",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": "Wǒ méiyǒu gēge. Wǒ yǒu yí gè dìdi. — both sentences come through (unprompted medium heard 我沒有…我有一個弟弟; forced alignment prefers the target over swapped 哥哥/弟弟). gēge was a little muffled (Whisper sometimes heard gāgā), but I couldn't reliably flag a tone on a specific syllable."
+    },
+    {
+      "n": "S2",
+      "section": "G · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "I eat eggs, and I drink water.",
+      "prompt_py": "Wǒ chī jīdàn, wǒ hē shuǐ.",
+      "answer": null,
+      "expected": [
+        "Wǒ chī jīdàn, wǒ hē shuǐ."
+      ],
+      "status": "voice_graded",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": "Wǒ chī jīdàn, wǒ hē shuǐ. — clear and complete (unprompted medium is 我吃鸡蛋,我喝水; forced alignment strongly prefers the target over 茶 and 米饭, and jīdàn and shuǐ are especially clear). Tones aren't clean enough on this short clip to name a problem syllable."
+    },
+    {
+      "n": "S3",
+      "section": "G · Say it out loud 🎤",
+      "kind": "voice",
+      "prompt_en": "Hello! How are you?",
+      "prompt_py": "Nǐ hǎo! Nǐ hǎo ma?",
+      "answer": null,
+      "expected": [
+        "Nǐ hǎo! Nǐ hǎo ma?"
+      ],
+      "status": "voice_graded",
+      "points": 15,
+      "max_points": 15,
+      "correction": null,
+      "note": "Nǐ hǎo! Nǐ hǎo ma? — clear (unprompted medium is 你好,你好嗎?; the English pass is 'Ni hao, ni hao ma.'). Tones aren't clean enough on this short clip to name a problem syllable."
+    }
+  ]
+}
