@@ -4,9 +4,9 @@
   "title_en": "Mini Conversations: My People and My Table",
   "title_py": "Xiǎo duìhuà: wǒ de jiārén hé wǒ de fàn zhuō",
   "graded_at": "2026-12-02",
-  "score": 217,
+  "score": 257,
   "max": 420,
-  "written_score": 172,
+  "written_score": 212,
   "written_max": 375,
   "voice_score": 45,
   "voice_max": 45,
@@ -151,11 +151,11 @@
         "animal counter",
         "measure word for animals"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "counter for animals",
-      "note": "wrote Count; zhī is the counter / measure word for animals"
+      "note": "Mei override: Count shows you grasped that zhī is for counting, but it's specifically the counter for animals. Counted as partial."
     },
     {
       "n": "10",
@@ -184,11 +184,11 @@
       "expected": [
         "that"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "that",
-      "note": "wrote there; expected that"
+      "note": "Mei override: nà is 'that'; 'there' is nàlǐ, closely related. Counted as partial."
     },
     {
       "n": "12",
