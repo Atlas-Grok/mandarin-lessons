@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "id": "l28",
+      "lesson_number": 28,
+      "title_en": "Tone Gym: Four Tones and Three Rules",
+      "title_py": "Shēngdiào jiànshēnfáng: sì gè shēngdiào hé sān tiáo guīzé",
+      "date": "2026-12-02",
+      "category": "Tones (mixed review)",
+      "hsk": 1
+    },
+    {
       "id": "l27",
       "lesson_number": 27,
       "title_en": "Mistake Clinic: Falling Tones and Look-alikes",
