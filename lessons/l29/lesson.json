@@ -1,0 +1,628 @@
+{
+  "lesson_number": 29,
+  "lesson_type": "story",
+  "title_en": "Story: Dinner with the Family",
+  "title_py": "Gùshi: Yìqǐ chī wǎnfàn",
+  "category": "Family and food (mixed)",
+  "hsk": 1,
+  "date": "2026-12-03",
+  "auditory_note": "Tap ▶ Listen to play each clip.",
+  "teach": {
+    "intro": {
+      "en": "Hi Evan! It's Thursday, a rotating practice day, so there are no new words. Today is story day: a short story about a family dinner, built only from words you already know, with a few that are due for another look (nà, shéi, yéye, liǎng, hóngsè, huángsè, mǐfàn, suì).",
+      "py": "Nǐ hǎo, Evan! Jīntiān shì xīngqīsì, shì lúnhuàn liànxí rì, suǒyǐ méiyǒu xīn cí. Jīntiān shì gùshi rì: yí gè guānyú quánjiā chī fàn de duǎn gùshi, zhǐ yòng nǐ yǐjīng rènshi de cí, hái yǒu jǐ gè gāi zài kàn yí cì de cí (nà, shéi, yéye, liǎng, hóngsè, huángsè, mǐfàn, suì)."
+    },
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Story: Dinner with the Family"
+      },
+      {
+        "type": "paragraph",
+        "en": "Today there are no new words. We read a short story, line by line, using only words you already know. Each line shows English first and pinyin underneath. Tap Listen, read the pinyin out loud, and notice the small words that come back again and again: shì, yǒu, de, hé. Some of the words you have not seen in a while are hiding in the story, too.",
+        "py": "Jīntiān méiyǒu xīn cí. Wǒmen yòng nǐ yǐjīng rènshi de cí dú yí gè duǎn gùshi, yí jù yí jù dú. Měi jù xiān yǒu Yīngwén, xià miàn shì pīnyīn. Diǎn Listen, dàshēng dú pīnyīn, zhùyì cháng chūxiàn de xiǎo cí: shì, yǒu, de, hé. Yǒuxiē nǐ hǎo jiǔ méi kàn de cí yě zài gùshi lǐ."
+      },
+      {
+        "type": "heading",
+        "text": "The story, line by line"
+      },
+      {
+        "type": "example",
+        "en": "This is my home.",
+        "py": "Zhè shì wǒ de jiā.",
+        "listen_url": "l29-s1.mp3",
+        "n": 1
+      },
+      {
+        "type": "example",
+        "en": "My home has four people.",
+        "py": "Wǒ de jiā yǒu sì gè rén.",
+        "listen_url": "l29-s2.mp3",
+        "n": 2
+      },
+      {
+        "type": "example",
+        "en": "This is my dad. This is my mom.",
+        "py": "Zhè shì wǒ de bàba. Zhè shì wǒ de māma.",
+        "listen_url": "l29-s3.mp3",
+        "n": 3
+      },
+      {
+        "type": "example",
+        "en": "This is my older brother. He is five years old.",
+        "py": "Zhè shì wǒ de gēge. Tā wǔ suì.",
+        "listen_url": "l29-s4.mp3",
+        "n": 4
+      },
+      {
+        "type": "example",
+        "en": "My home has one cat.",
+        "py": "Wǒ jiā yǒu yì zhī māo.",
+        "listen_url": "l29-s5.mp3",
+        "n": 5
+      },
+      {
+        "type": "example",
+        "en": "The cat is yellow. The cat likes to eat fish.",
+        "py": "Māo shì huángsè. Māo xǐhuan chī yú.",
+        "listen_url": "l29-s6.mp3",
+        "n": 6
+      },
+      {
+        "type": "example",
+        "en": "Mom eats rice and vegetables.",
+        "py": "Māma chī mǐfàn hé cài.",
+        "listen_url": "l29-s7.mp3",
+        "n": 7
+      },
+      {
+        "type": "example",
+        "en": "Dad eats meat and drinks soup.",
+        "py": "Bàba chī ròu, hē tāng.",
+        "listen_url": "l29-s8.mp3",
+        "n": 8
+      },
+      {
+        "type": "example",
+        "en": "My older brother drinks milk and eats bread.",
+        "py": "Gēge hē niúnǎi, chī miànbāo.",
+        "listen_url": "l29-s9.mp3",
+        "n": 9
+      },
+      {
+        "type": "example",
+        "en": "I drink water and eat one apple. My apple is red.",
+        "py": "Wǒ hē shuǐ, chī yí gè píngguǒ. Wǒ de píngguǒ shì hóngsè.",
+        "listen_url": "l29-s10.mp3",
+        "n": 10
+      },
+      {
+        "type": "example",
+        "en": "I love my home.",
+        "py": "Wǒ ài wǒ de jiā.",
+        "listen_url": "l29-s11.mp3",
+        "n": 11
+      },
+      {
+        "type": "heading",
+        "text": "Words from the story worth a second look"
+      },
+      {
+        "type": "vocab_card",
+        "en": "that",
+        "py": "nà",
+        "note_en": "Zhè is this (close), nà is that (far). Nà shì wǒ de māo = That is my cat.",
+        "note_py": "Zhè shì zhè ge, nà shì nà ge. Nà shì wǒ de māo.",
+        "listen_url": "l29-na.mp3"
+      },
+      {
+        "type": "vocab_card",
+        "en": "who",
+        "py": "shéi",
+        "note_en": "The question word stays where the answer goes: Zhè shì shéi? = Who is this?",
+        "note_py": "Shéi zài wèntí lǐ de wèizhi hé dá'àn yíyàng.",
+        "listen_url": "l29-shei.mp3"
+      },
+      {
+        "type": "vocab_card",
+        "en": "grandpa (father's father)",
+        "py": "yéye",
+        "note_en": "Yéye is dad's dad. The second ye is light.",
+        "note_py": "Yéye shì bàba de bàba. Dì-èr gè ye shì qīngshēng.",
+        "listen_url": "l29-yeye.mp3"
+      },
+      {
+        "type": "vocab_card",
+        "en": "two (counting things)",
+        "py": "liǎng",
+        "note_en": "Say liǎng, not èr, before a counter: liǎng zhī māo.",
+        "note_py": "Zài liàngcí qiánmiàn shuō liǎng, bú shuō èr: liǎng zhī māo.",
+        "listen_url": "l29-liang.mp3"
+      },
+      {
+        "type": "vocab_card",
+        "en": "red",
+        "py": "hóngsè",
+        "note_en": "Hóng rises, sè falls. The apple is hóngsè.",
+        "note_py": "Hóng shì dì-èr shēng, sè shì dì-sì shēng.",
+        "listen_url": "l29-hongse.mp3"
+      },
+      {
+        "type": "example",
+        "en": "That is my grandpa.",
+        "py": "Nà shì wǒ de yéye.",
+        "listen_url": "l29-s12.mp3",
+        "n": 12
+      },
+      {
+        "type": "callout",
+        "kind": "tip",
+        "title": "Reading tip",
+        "body_en": "Read the story once for meaning, then again out loud. If a line feels hard, break it at the commas: Bàba chī ròu / hē tāng.",
+        "body_py": "Xiān dú yí biàn lǐjiě yìsi, zài dàshēng dú yí biàn. Rúguǒ yí jù hěn nán, jiù zài dòuhào nàlǐ tíng yíxià: Bàba chī ròu / hē tāng."
+      }
+    ]
+  },
+  "practice": {
+    "how_to": "Type your answers in the boxes below. Use tone marks on every pinyin answer (missing tones earn half credit). For 🎤 S1–S4, record a short clip on this page. Then tap Submit.",
+    "sections": [
+      {
+        "title": "A · What does it say? (pinyin → English)",
+        "items": [
+          {
+            "n": 1,
+            "type": "prompt",
+            "prompt_en": "Wǒ de jiā yǒu sì gè rén.",
+            "prompt_py": "?"
+          },
+          {
+            "n": 2,
+            "type": "prompt",
+            "prompt_en": "Māo xǐhuan chī yú.",
+            "prompt_py": "?"
+          },
+          {
+            "n": 3,
+            "type": "prompt",
+            "prompt_en": "Bàba chī ròu, hē tāng.",
+            "prompt_py": "?"
+          },
+          {
+            "n": 4,
+            "type": "prompt",
+            "prompt_en": "Gēge wǔ suì.",
+            "prompt_py": "?"
+          },
+          {
+            "n": 5,
+            "type": "prompt",
+            "prompt_en": "Māma chī mǐfàn hé cài.",
+            "prompt_py": "?"
+          }
+        ]
+      },
+      {
+        "title": "B · English → pinyin (mark every tone)",
+        "items": [
+          {
+            "n": 6,
+            "type": "prompt",
+            "prompt_en": "red",
+            "prompt_py": "?"
+          },
+          {
+            "n": 7,
+            "type": "prompt",
+            "prompt_en": "yellow",
+            "prompt_py": "?"
+          },
+          {
+            "n": 8,
+            "type": "prompt",
+            "prompt_en": "that",
+            "prompt_py": "?"
+          },
+          {
+            "n": 9,
+            "type": "prompt",
+            "prompt_en": "who",
+            "prompt_py": "?"
+          },
+          {
+            "n": 10,
+            "type": "prompt",
+            "prompt_en": "grandpa (father's father)",
+            "prompt_py": "?"
+          }
+        ]
+      },
+      {
+        "title": "C · Fill in the blank (type only the missing word, with its tone mark)",
+        "items": [
+          {
+            "n": 11,
+            "type": "fill",
+            "prompt_en": "This is my home.",
+            "prompt_py": "Zhè ___ wǒ de jiā."
+          },
+          {
+            "n": 12,
+            "type": "fill",
+            "prompt_en": "My home has four people.",
+            "prompt_py": "Wǒ de jiā ___ sì gè rén."
+          },
+          {
+            "n": 13,
+            "type": "fill",
+            "prompt_en": "Dad eats meat and drinks soup.",
+            "prompt_py": "Bàba chī ròu, ___ tāng."
+          },
+          {
+            "n": 14,
+            "type": "fill",
+            "prompt_en": "Mom eats rice and vegetables.",
+            "prompt_py": "Māma chī mǐfàn ___ cài."
+          },
+          {
+            "n": 15,
+            "type": "fill",
+            "prompt_en": "My older brother is five years old.",
+            "prompt_py": "Gēge wǔ ___."
+          },
+          {
+            "n": 16,
+            "type": "fill",
+            "prompt_en": "I have two cats.",
+            "prompt_py": "Wǒ yǒu ___ zhī māo."
+          }
+        ]
+      },
+      {
+        "title": "D · Build a sentence",
+        "items": [
+          {
+            "n": 17,
+            "type": "unscramble",
+            "prompt_en": "I love my home.",
+            "unscramble": "ài / wǒ / de / jiā / wǒ"
+          },
+          {
+            "n": 18,
+            "type": "unscramble",
+            "prompt_en": "The cat likes to eat fish.",
+            "unscramble": "chī / yú / xǐhuan / māo"
+          }
+        ]
+      },
+      {
+        "title": "E · About you (open answers, Mei will review)",
+        "items": [
+          {
+            "n": 19,
+            "type": "open",
+            "prompt_en": "In pinyin, write who is in your family. For example: Wǒ de jiā yǒu ___ gè rén. Use at least one family word.",
+            "hint": "Wǒ de jiā yǒu sì gè rén."
+          },
+          {
+            "n": 20,
+            "type": "open",
+            "prompt_en": "In pinyin, write one thing you eat and one thing you drink today.",
+            "hint": "Wǒ chī ___. Wǒ hē ___."
+          }
+        ]
+      },
+      {
+        "title": "F · Say it out loud 🎤",
+        "intro_callout": {
+          "title": "Retell the story out loud",
+          "body_en": "Listen first, then record S1–S4 right on this page. Read like you are telling a story to a child.",
+          "body_py": "Xiān tīng, ránhòu lùyīn S1 dào S4. Xiàng gěi háizi jiǎng gùshi yíyàng dú."
+        },
+        "items": [
+          {
+            "n": "S1",
+            "type": "say",
+            "prompt_en": "This is my home.",
+            "prompt_py": "Zhè shì wǒ de jiā.",
+            "listen_url": "l29-s1.mp3"
+          },
+          {
+            "n": "S2",
+            "type": "say",
+            "prompt_en": "The cat likes to eat fish.",
+            "prompt_py": "Māo xǐhuan chī yú.",
+            "listen_url": "l29-s6b.mp3"
+          },
+          {
+            "n": "S3",
+            "type": "say",
+            "prompt_en": "Dad eats meat and drinks soup.",
+            "prompt_py": "Bàba chī ròu, hē tāng.",
+            "listen_url": "l29-s8.mp3"
+          },
+          {
+            "n": "S4",
+            "type": "say",
+            "prompt_en": "I love my home.",
+            "prompt_py": "Wǒ ài wǒ de jiā.",
+            "listen_url": "l29-s11.mp3"
+          }
+        ]
+      }
+    ]
+  },
+  "closing": {
+    "en": "Nice work, Evan! Reading a whole story in Mandarin, even a small one, is a real step. Tap Submit when your answers and clips are ready. Jiāyóu!",
+    "py": "Zuò de hǎo, Evan! Yòng Zhōngwén dú wán yí gè gùshi, jíshǐ hěn xiǎo, yě shì hěn dà de jìnbù. Dá'àn hé lùyīn zhǔnbèi hǎo le jiù diǎn Submit. Jiāyóu!"
+  },
+  "answer_key": {
+    "items": [
+      {
+        "n": "1",
+        "kind": "english",
+        "expected": [
+          "my home has four people",
+          "my family has four people",
+          "there are four people in my family",
+          "there are four people in my home",
+          "my family has four members"
+        ],
+        "words": [
+          "jiā",
+          "sì",
+          "rén"
+        ]
+      },
+      {
+        "n": "2",
+        "kind": "english",
+        "expected": [
+          "the cat likes to eat fish",
+          "the cat likes eating fish",
+          "cat likes to eat fish",
+          "cats like to eat fish",
+          "cats like eating fish"
+        ],
+        "words": [
+          "māo",
+          "xǐhuan",
+          "yú"
+        ]
+      },
+      {
+        "n": "3",
+        "kind": "english",
+        "expected": [
+          "dad eats meat and drinks soup",
+          "dad eats meat, drinks soup",
+          "dad eats meat, and drinks soup",
+          "dad eats meat and drinks the soup"
+        ],
+        "words": [
+          "bàba",
+          "ròu",
+          "tāng"
+        ]
+      },
+      {
+        "n": "4",
+        "kind": "english",
+        "expected": [
+          "older brother is five years old",
+          "my older brother is five years old",
+          "older brother is five",
+          "the older brother is five years old"
+        ],
+        "words": [
+          "gēge",
+          "wǔ",
+          "suì"
+        ]
+      },
+      {
+        "n": "5",
+        "kind": "english",
+        "expected": [
+          "mom eats rice and vegetables",
+          "mom eats rice and dishes",
+          "mom eats rice and vegetable",
+          "mom eats rice and food",
+          "mom eats rice and veggies"
+        ],
+        "words": [
+          "māma",
+          "mǐfàn",
+          "hé",
+          "cài"
+        ]
+      },
+      {
+        "n": "6",
+        "kind": "pinyin",
+        "expected": [
+          "hóngsè"
+        ],
+        "words": [
+          "hóngsè"
+        ]
+      },
+      {
+        "n": "7",
+        "kind": "pinyin",
+        "expected": [
+          "huángsè"
+        ],
+        "words": [
+          "huángsè"
+        ]
+      },
+      {
+        "n": "8",
+        "kind": "pinyin",
+        "expected": [
+          "nà"
+        ],
+        "words": [
+          "nà"
+        ]
+      },
+      {
+        "n": "9",
+        "kind": "pinyin",
+        "expected": [
+          "shéi"
+        ],
+        "words": [
+          "shéi"
+        ]
+      },
+      {
+        "n": "10",
+        "kind": "pinyin",
+        "expected": [
+          "yéye"
+        ],
+        "words": [
+          "yéye"
+        ]
+      },
+      {
+        "n": "11",
+        "kind": "pinyin",
+        "expected": [
+          "shì"
+        ],
+        "words": [
+          "shì",
+          "jiā"
+        ]
+      },
+      {
+        "n": "12",
+        "kind": "pinyin",
+        "expected": [
+          "yǒu"
+        ],
+        "words": [
+          "yǒu",
+          "rén"
+        ]
+      },
+      {
+        "n": "13",
+        "kind": "pinyin",
+        "expected": [
+          "hē"
+        ],
+        "words": [
+          "hē",
+          "tāng"
+        ]
+      },
+      {
+        "n": "14",
+        "kind": "pinyin",
+        "expected": [
+          "hé"
+        ],
+        "words": [
+          "hé",
+          "mǐfàn"
+        ]
+      },
+      {
+        "n": "15",
+        "kind": "pinyin",
+        "expected": [
+          "suì"
+        ],
+        "words": [
+          "suì",
+          "wǔ"
+        ]
+      },
+      {
+        "n": "16",
+        "kind": "pinyin",
+        "expected": [
+          "liǎng"
+        ],
+        "words": [
+          "liǎng",
+          "zhī"
+        ]
+      },
+      {
+        "n": "17",
+        "kind": "sentence",
+        "expected": [
+          "Wǒ ài wǒ de jiā."
+        ],
+        "words": [
+          "ài",
+          "jiā",
+          "de"
+        ]
+      },
+      {
+        "n": "18",
+        "kind": "sentence",
+        "expected": [
+          "Māo xǐhuan chī yú."
+        ],
+        "words": [
+          "māo",
+          "xǐhuan",
+          "yú"
+        ]
+      },
+      {
+        "n": "19",
+        "kind": "open",
+        "model_answer_en": "My family has four people: my wife, my two kids and me.",
+        "model_answer_py": "Wǒ de jiā yǒu sì gè rén."
+      },
+      {
+        "n": "20",
+        "kind": "open",
+        "model_answer_en": "I eat bread and drink tea.",
+        "model_answer_py": "Wǒ chī miànbāo, wǒ hē chá."
+      },
+      {
+        "n": "S1",
+        "kind": "voice",
+        "words": [
+          "zhè",
+          "shì",
+          "jiā"
+        ]
+      },
+      {
+        "n": "S2",
+        "kind": "voice",
+        "words": [
+          "māo",
+          "xǐhuan",
+          "yú"
+        ]
+      },
+      {
+        "n": "S3",
+        "kind": "voice",
+        "words": [
+          "bàba",
+          "ròu",
+          "tāng"
+        ]
+      },
+      {
+        "n": "S4",
+        "kind": "voice",
+        "words": [
+          "ài",
+          "jiā"
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "id": "l29",
+      "lesson_number": 29,
+      "title_en": "Story: Dinner with the Family",
+      "title_py": "Gùshi: Yìqǐ chī wǎnfàn",
+      "date": "2026-12-03",
+      "category": "Family and food (mixed)",
+      "hsk": 1
+    },
+    {
       "id": "l28",
       "lesson_number": 28,
       "title_en": "Tone Gym: Four Tones and Three Rules",
