@@ -1,6 +1,15 @@
 {
   "lessons": [
     {
+      "id": "l30",
+      "lesson_number": 30,
+      "title_en": "Weekly Quiz & Speed Round: Colors, Family and Food",
+      "title_py": "Měi zhōu cèyàn hé kuài sù huídá: yánsè, jiārén hé shíwù",
+      "date": "2026-12-04",
+      "category": "Mixed",
+      "hsk": 1
+    },
+    {
       "id": "l29",
       "lesson_number": 29,
       "title_en": "Story: Dinner with the Family",
