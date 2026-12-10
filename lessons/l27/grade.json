@@ -4,9 +4,9 @@
   "title_en": "Mistake Clinic: Falling Tones and Look-alikes",
   "title_py": "Cuòwù mén zhěn: xiàjiàng shēngdiào hé xiàng de cí",
   "graded_at": "2026-12-10",
-  "score": 328,
+  "score": 348,
   "max": 390,
-  "written_score": 290,
+  "written_score": 310,
   "written_max": 345,
   "voice_score": 38,
   "voice_max": 45,
@@ -183,11 +183,11 @@
         "animal counter",
         "measure word for animals"
       ],
-      "status": "wrong",
-      "points": -12,
+      "status": "partial",
+      "points": 8,
       "max_points": 15,
       "correction": "counter for animals",
-      "note": "wrote count; zhī is the counter / measure word for animals"
+      "note": "Mei override: Count shows you grasped that zhī is for counting, but it's specifically the counter for animals. Counted as partial."
     },
     {
       "n": "12",
